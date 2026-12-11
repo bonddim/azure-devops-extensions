@@ -1,5 +1,14 @@
 # Toolbox Changelog
 
+## 0.1.6
+
+### Patch Changes
+
+- 24b935b: chore(deps): update dependency tslib to ^2.9.1
+- 1c775b7: chore(deps): update dependency semver to ^7.8.6
+- 17cb9b3: chore(deps): update dependency azure-pipelines-task-lib to ^5.283.3
+- 19584ef: chore(deps): update dependency azure-pipelines-tool-lib to ^2.283.0
+
 ## 0.1.5
 
 ### Patch Changes
