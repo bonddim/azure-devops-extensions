@@ -23,7 +23,6 @@ Install the extension from the
 | `version`    | String             | No       | `latest` | CLI version to install (`latest`, `server`, or a specific version like `v3.3.0`)          |
 | `options`    | String             | No       |          | Extra arguments for the `ARGOCD_OPTS` environment variable (e.g. `--grpc-web --insecure`) |
 
-
 ### Install latest version
 
 Use this configuration to install the latest released version:
@@ -76,7 +75,6 @@ When version is set to `server`, the task first attempts to download the binary 
 (`{serverUrl}/download/argocd-{platform}-{arch}`).
 If the server returns a non-2xx HTTP response, it falls back to the GitHub releases download using the resolved server version and logs a warning.
 Any other error (network failure, disk error, etc.) fails the task immediately without a fallback.
-
 
 ## Environment Variables
 

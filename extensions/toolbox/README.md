@@ -7,6 +7,7 @@ Uses the GitHub API to automatically detect the correct binary for the current p
 ## Authentication
 
 GitHub authentication is **required**. Provide one of:
+
 - A GitHub service connection via the `connection` input (preferred)
 - The `GITHUB_TOKEN` environment variable
 
