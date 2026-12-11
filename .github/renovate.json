@@ -2,5 +2,13 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:best-practices", ":enableVulnerabilityAlerts", "customManagers:biomeVersions", "schedule:weekly"],
   "enabledManagers": ["github-actions", "npm"],
-  "automerge": true
+  "automerge": true,
+  "gitIgnoredAuthors": ["169367001+bonddim-actions[bot]@users.noreply.github.com"],
+  "packageRules": [
+    {
+      "description": "Always edit the catalog line so dependency-changesets-action detects prod dep updates",
+      "matchDepTypes": ["pnpm.catalog.default"],
+      "rangeStrategy": "bump"
+    }
+  ]
 }

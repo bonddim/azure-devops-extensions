@@ -13,5 +13,5 @@ cleanupUnusedCatalogs: true
 allowBuilds:
   esbuild: true
   simple-git-hooks: true
-updateConfig:
+update:
   changeset: true
