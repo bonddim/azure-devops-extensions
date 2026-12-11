@@ -1,5 +1,13 @@
 # Terramate Extension Changelog
 
+## 1.1.2
+
+### Patch Changes
+
+- 24b935b: chore(deps): update dependency tslib to ^2.9.1
+- 17cb9b3: chore(deps): update dependency azure-pipelines-task-lib to ^5.283.3
+- 19584ef: chore(deps): update dependency azure-pipelines-tool-lib to ^2.283.0
+
 ## 1.1.1
 
 ### Patch Changes
