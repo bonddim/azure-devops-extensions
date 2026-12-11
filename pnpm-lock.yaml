@@ -193,7 +193,7 @@ catalogs:
       specifier: ^2.283.0
       version: 2.283.0
     semver:
-      specifier: ^7.8.5
+      specifier: ^7.8.6
       version: 7.8.6
     tslib:
       specifier: ^2.9.1
