@@ -84,5 +84,4 @@ Pinned versions work the same way, with or without the `v` prefix:
 No `filePattern` is needed - Terramate's release assets are matched unambiguously on Linux (x64, arm64),
 Windows (x64), and macOS (arm64) agents.
 
-
 > **Note:** This is not an official Terramate extension.
