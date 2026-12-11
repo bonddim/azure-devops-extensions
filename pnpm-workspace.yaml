@@ -4,7 +4,7 @@ packages:
 
 catalog:
   "@octokit/rest": ^22.0.1
-  azure-pipelines-task-lib: ^5.279.0
+  azure-pipelines-task-lib: ^5.283.3
   azure-pipelines-tool-lib: ^2.280.0
   semver: ^7.8.5
   tslib: ^2.9.1
