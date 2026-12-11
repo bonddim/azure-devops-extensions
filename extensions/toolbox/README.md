@@ -49,6 +49,13 @@ GitHub authentication is **required**. Provide one of:
     repository: "hashicorp/terraform"
     filePattern: "terraform_*"
 
+# Tool name differs from repository name
+- task: GitHubToolInstaller@0
+  inputs:
+    connection: "my-github-connection"
+    repository: "opentofu/opentofu"
+    toolName: "tofu"
+
 # Multiple tools
 - task: GitHubToolInstaller@0
   inputs:
@@ -67,6 +74,7 @@ GitHub authentication is **required**. Provide one of:
 | ------------- | -------- | -------- | --------------------------------------------------------------------------------- |
 | `connection`  | No       | -        | GitHub service connection. Required if `GITHUB_TOKEN` env var is not set          |
 | `repository`  | Yes      | -        | GitHub repository in `owner/repo` format                                          |
+| `toolName`    | No       | repo     | Executable name, if it differs from the repository name (e.g. `tofu`)             |
 | `version`     | No       | `latest` | `latest`, exact version (`v1.2.3`), or semver range (`1.0.x`, `~1.2.0`, `^1.0.0`) |
 | `filePattern` | No       | -        | Glob pattern to filter release assets when auto-detection finds multiple matches  |
 

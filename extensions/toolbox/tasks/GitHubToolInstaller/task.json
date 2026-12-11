@@ -10,7 +10,7 @@
   "author": "Dmytro Bondar",
   "version": {
     "Major": 0,
-    "Minor": 0,
+    "Minor": 1,
     "Patch": 1
   },
   "minimumAgentVersion": "3.232.1",
@@ -29,6 +29,13 @@
       "label": "GitHub Repository",
       "required": true,
       "helpMarkDown": "GitHub repository in `owner/repo` format (e.g., `cli/cli`)"
+    },
+    {
+      "name": "toolName",
+      "type": "string",
+      "label": "Tool Name",
+      "required": false,
+      "helpMarkDown": "Executable name when it differs from the repository name (e.g., `tofu` for `opentofu/opentofu`). Defaults to the repository name"
     },
     {
       "name": "version",

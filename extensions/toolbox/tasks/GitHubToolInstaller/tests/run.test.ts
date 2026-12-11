@@ -484,6 +484,18 @@ describe('run', () => {
       expect(mockedTask.setResult).toHaveBeenCalledWith(task.TaskResult.Failed, 'API rate limit exceeded', true)
     })
 
+    it('should install under toolName when provided', async () => {
+      mockInputs({ repository: 'opentofu/opentofu', toolName: 'tofu' })
+      mockedTask.getVariable.mockReturnValue('token')
+      mockOctokit.rest.repos.getLatestRelease.mockResolvedValue(mockRelease('v1.0.0', LINUX_ASSETS))
+      mockInstallTool.mockResolvedValue(undefined)
+
+      await run()
+
+      expect(mockInstallTool).toHaveBeenCalledWith('tofu', '1.0.0', expect.any(String), true)
+      expect(mockedTask.setResult).toHaveBeenCalledWith(task.TaskResult.Succeeded, 'Installed tofu 1.0.0', true)
+    })
+
     it('should fail when installTool throws', async () => {
       mockInputs({ repository: 'owner/tool' })
       mockedTask.getVariable.mockReturnValue('token')

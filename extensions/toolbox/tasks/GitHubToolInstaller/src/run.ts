@@ -178,6 +178,7 @@ export async function run() {
     const inputVersion = taskLib.getInput('version') ?? 'latest'
     const connection = taskLib.getInput('connection')
     const filePattern = taskLib.getInput('filePattern')
+    const toolName = taskLib.getInput('toolName')
 
     // Authenticate
     const token = getAuthToken(connection)
@@ -198,10 +199,11 @@ export async function run() {
     taskLib.debug(`Matched asset: ${asset.name}`)
 
     const isArchive = isArchiveFile(asset.name)
+    const tool = toolName || repo
 
-    await utils.installTool(repo, version, asset.browser_download_url, isArchive)
+    await utils.installTool(tool, version, asset.browser_download_url, isArchive)
 
-    taskLib.setResult(taskLib.TaskResult.Succeeded, `Installed ${repo} ${version}`, true)
+    taskLib.setResult(taskLib.TaskResult.Succeeded, `Installed ${tool} ${version}`, true)
   } catch (error) {
     taskLib.setResult(taskLib.TaskResult.Failed, (error as Error).message, true)
   }
