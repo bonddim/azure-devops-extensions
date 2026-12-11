@@ -1,5 +1,11 @@
 # Toolbox Changelog
 
+## 0.2.0
+
+### Minor Changes
+
+- d33ceae: GitHubToolInstaller: add `toolName` input for tools whose executable differs from the repository name (e.g. `tofu` from `opentofu/opentofu`)
+
 ## 0.1.6
 
 ### Patch Changes
